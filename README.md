@@ -1,14 +1,20 @@
-# Práctica: Sistema Monitor de Agua
+# Práctica: Paradigma Orientado a Objetos (`Practica_MonitorAgua`)
 
-## Descripción General
-Sistema desarrollado en Python bajo el paradigma de Programación Orientada a Objetos (POO) para modelar cuerpos de agua, registrar mediciones ambientales, evaluar sus condiciones y gestionar excepciones personalizadas durante la ejecución.
+**Integrantes:**
+* Juárez Bobadilla Miguel Isaí
+* Rojano Soberanes Dayron
+
+---
+
+## Descripción general
+Aplicación desarrollada en Python bajo el Paradigma Orientado a Objetos (POO) que permite registrar cuerpos de agua (lagos, lagunas y jagüeyes) y almacenar mediciones ambientales periódicas de **pH**, **temperatura (°C)**, **oxígeno disuelto (mg/L)** y **turbidez (NTU)** mediante consola. El sistema valida los parámetros contra rangos didácticos, evalúa las condiciones del agua y controla errores operativos mediante excepciones personalizadas, empleando únicamente la biblioteca estándar de Python.
 
 ---
 
 ## Instrucciones para activar el entorno virtual
+Abre una terminal dentro de la carpeta raíz `Practica_MonitorAgua/` y ejecuta el comando correspondiente a tu sistema operativo:
 
-Abre una terminal en la carpeta raíz del proyecto (`Practica_MonitorAgua/`) y ejecuta el comando correspondiente a tu sistema operativo:
-
-* **En Windows (PowerShell / CMD):**
+* **Windows:**
   ```bash
+  python -m venv venv
   venv\Scripts\activate
